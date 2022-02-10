@@ -38,7 +38,7 @@ _ | _
 
 We pay special attention to the configuration of the output device through the ALSA program that will have to act on the external sound card that we will connect to one of the USB ports
 
-
+![](https://github.com/ea3dyy/RadiumTV/blob/main/soundcard.jpg)
 
 
 
