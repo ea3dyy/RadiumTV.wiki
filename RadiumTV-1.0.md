@@ -93,6 +93,13 @@ _from datetime import date_
 
 _import webbrowser		# obre navegador per mostrar una URL_
 
+2.- We define initial and global variables
+
+We place inside the variable ‘variable_linies’ the content of the file “broadcast.txt” that contains the playlist from which it will select lines sequentially with the counter “n”:
+
+`arxiu_text=open("broadcast.txt","r")`
+3.- Functions with the commands that execute each button to play the selected broadcasting station.
+
 
 
 
