@@ -114,7 +114,7 @@ We place inside the variable ‘variable_linies’ the content of the file “br
 5.- TV stations.
 Each TKinter button opens the Chromium browser at the URL set to the corresponding variable.
 
-`def mem01():`
+> `def mem01():`
 
 > `           tv1='https://www.rtve.es/play/videos/directo/la-1/'
 
