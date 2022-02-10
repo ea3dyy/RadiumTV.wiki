@@ -22,6 +22,7 @@ So let's start by installing the two daemons and also the Alsa Mixer sound contr
 
 So let’s open a terminsl window continue with the following commands:
 
+`sudo apt-get install –y mpd mpc alsa utils`
 
 
 
