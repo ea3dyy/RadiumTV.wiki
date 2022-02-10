@@ -32,9 +32,8 @@ Once installed we will configure the server from its conf file.
 
 By default, these directories mark us to locate the audio files, but in our case we will only play streaming from the internet and the playlist will be linked from our Python program.. So we'll leave it liket that, removing the # symbol from the beginning of these two lines:
 
-`music_directory		“/var/lib/mpd/music”`
-_ | _ 
-`playlist_directory		“/var/lib/mpd/playlists”`
+> `music_directory		“/var/lib/mpd/music”`
+> `playlist_directory		“/var/lib/mpd/playlists”`
 
 We pay special attention to the configuration of the output device through the ALSA program that will have to act on the external sound card that we will connect to one of the USB ports
 
