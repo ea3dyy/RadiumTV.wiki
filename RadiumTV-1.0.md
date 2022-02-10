@@ -116,7 +116,7 @@ Each TKinter button opens the Chromium browser at the URL set to the correspondi
 
 > `def mem01():`
 
-> `           tv1='https://www.rtve.es/play/videos/directo/la-1/'
+>            `tv1='https://www.rtve.es/play/videos/directo/la-1/'
 
 >            `webbrowser.open(tv1,0,False`
 
