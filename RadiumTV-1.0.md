@@ -69,18 +69,29 @@ Let’s show the most basic sections of the program:
 
 1.- Let's start by importing the necessary libràries
 
-`# -*- coding:utf-8 -*-`
-`import Tkinter			# Per crear la finestra gràfica`
-`from Tkinter import Canvas`
-`from Tkinter import *`
-`from io import open		# obre un fitxer de text on es troba la llista de reproducció`
-`import sys`
-`import subprocess	# permet executar programes o instruccions externes a python`
-`import unicodedata		# codi de caràcters emprats en les etiquetes i comentaris`
-`import time			# importa data i hora per al rellotge`
-`import datetime			`
-`from datetime import date`
-`import webbrowser		# obre navegador per mostrar una URL`
+_# -*- coding:utf-8 -*-_
+
+_import Tkinter			# Per crear la finestra gràfica_
+
+_from Tkinter import Canvas_
+
+_from Tkinter import *_
+
+_from io import open		# obre un fitxer de text on es troba la llista de reproducció_
+
+_import sys_
+
+_import subprocess	# permet executar programes o instruccions externes a python_
+
+_import unicodedata		# codi de caràcters emprats en les etiquetes i comentaris_
+
+_import time			# importa data i hora per al rellotge_
+
+_import datetime			_
+
+_from datetime import date_
+
+_import webbrowser		# obre navegador per mostrar una URL_
 
 
 
