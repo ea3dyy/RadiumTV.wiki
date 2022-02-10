@@ -48,17 +48,17 @@ You can download this file and modify it according to your purpose.
 
 ## List of orders that we can use from MPC
 
-_mpc clear ->Clean list_
+> _mpc clear ->Clean list_
 
-_mpc playlist -> Show the list_
+> _mpc playlist -> Show the list_
 
-_mpc add http://mp3.webpage.com:80  -> d dan URL tho the list_
+> _mpc add http://mp3.webpage.com:80  -> d dan URL tho the list_
 
-_mpc play -> Play_ 
+> _mpc play -> Play_ 
 
-_mpc stop -> Stop playing_
+> _mpc stop -> Stop playing_
 
-_mpc save Chillout -> Save a created list_
+> _mpc save Chillout -> Save a created list_
 
 _mpc load News -> Upload a new list_
 
