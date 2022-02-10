@@ -18,7 +18,7 @@ Of course, the end of is part of everyone's imagination and creativity, but in t
 ### MPD i MPC
 The Raspberry Pi will initially behaves like a player of local mp3 audio files or from the internet using the MPD daemon.
 
-**MPD (music player daemon)** acts as an audio or streaming source server that will send the transmissions to the sound amplifier. On the other hand, **MPC (music player command)** will be the interface from which we will send the commands that manage play, stop, playlists, etc. Acting on your own local mp3 files or on your own internet URLs.
+**MPD (music player daemon)** acts as an audio streaming source server that will send the transmissions to the sound amplifier. On the other hand, **MPC (music player command)** will be the interface from which we will send the commands that manage play, stop, playlists, etc. Acting on your own local mp3 files or on your own internet URLs.
 
 ![](https://github.com/ea3dyy/RadiumTV/blob/main/mpcmpd.jpg)
 So let's start by installing the two daemons and also the Alsa Mixer sound control utility, but first let's take a look at the Music Player Daemon manual to learn more about its possibilities.
@@ -27,7 +27,7 @@ So let's start by installing the two daemons and also the Alsa Mixer sound contr
 
 [https://linux.die.net/man/1/mpc](https://linux.die.net/man/1/mpc)
 
-So let’s open a terminsl window continue with the following commands:
+So let’s open a terminal window and continue with the following commands:
 
 `sudo apt-get install –y mpd mpc alsa utils`
 
@@ -70,6 +70,9 @@ _mpc load News -> Upload a new list_
 
 ## Software description
 The software is quite simple. It features a first screen with a group of buttons that play the 10 favorite stations. Below are the international stations grouped by countries that we will select from the buttons on the right.
+
+The names of each broadcast station are written in broadcast.txt and its URLs are generatet throug an mpc command:
+> _mpc add http://mp3.webpage.com:80
 
 Let’s show the most basic sections of the program:
 
