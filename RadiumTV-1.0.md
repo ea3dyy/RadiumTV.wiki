@@ -109,8 +109,16 @@ We place inside the variable ‘variable_linies’ the content of the file “br
 
 4.- Buttons positioning in the window and function command that executes
 
+> `memoria1=Tkinter.Button(finestra, text="Mem 1", font=("Verdana",15), width=8, height=2, bg="#999900", fg="#FFFFFF", command = mem01).place(x=10,y=65)`
 
+5.- TV stations.
+Each TKinter button opens the Chromium browser at the URL set to the corresponding variable.
 
+`def mem01():`
+
+``           tv1='https://www.rtve.es/play/videos/directo/la-1/'``
+
+           ``webbrowser.open(tv1,0,False``
 
 
 
