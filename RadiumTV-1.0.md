@@ -46,3 +46,28 @@ You can download this file and modify it according to your purpose.
 
 [mpd.conf](https://drive.google.com/file/d/1yt5OiRTCJlKwRoFDD6RQ5362Fz5jkySf/view?usp=sharing)
 
+## List of orders that we can use from MPC
+
+_mpc clear ->Clean list_
+
+_mpc playlist -> Show the list_
+
+_mpc add http://mp3.webpage.com:80  -> d dan URL tho the list_
+
+_mpc play -> Play_ 
+
+_mpc stop -> Stop playing_
+
+_mpc save Chillout -> Save a created list_
+
+_mpc load News -> Upload a new list_
+
+## Software description
+The software is quite simple. It features a first screen with a group of buttons that play the 10 favorite stations. Below are the international stations grouped by countries that we will select from the buttons on the right.
+
+
+
+
+
+
+
