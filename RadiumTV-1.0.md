@@ -44,5 +44,5 @@ We pay special attention to the configuration of the output device through the A
 
 You can download this file and modify it according to your purpose.
 
-[https://github.com/ea3dyy/RadiumTV/blob/main/mpd.conf]
+[mpd.conf](https://drive.google.com/file/d/1yt5OiRTCJlKwRoFDD6RQ5362Fz5jkySf/view?usp=sharing)
 
