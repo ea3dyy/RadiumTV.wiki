@@ -100,7 +100,7 @@ We place inside the variable ‘variable_linies’ the content of the file “br
 
 3.- Functions with the commands that execute each button to play the selected broadcasting station.
 
-`def mem01():`
+> `def mem01():`
 
 > `     subprocess.call("mpc stop", shell=True)   	# Stop playing actual .Atura la reproducció anterior`
 
