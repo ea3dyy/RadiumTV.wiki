@@ -43,5 +43,6 @@ We pay special attention to the configuration of the output device through the A
 ![](https://github.com/ea3dyy/RadiumTV/blob/main/alsa.JPG)
 
 You can download this file and modify it according to your purpose.
-mpd.conf
+
+[https://github.com/ea3dyy/RadiumTV/blob/main/mpd.conf](mpd.conf)
 
