@@ -102,9 +102,8 @@ We place inside the variable ‘variable_linies’ the content of the file “br
 
 > `def mem01():`
 
-> `     subprocess.call("mpc stop", shell=True)   	# Stop playing actual .Atura la reproducció anterior`
-
-> `     subprocess.call("mpc play 1", shell=True)  	# Play URL in the position  1 in the list`
+>     `subprocess.call("mpc stop", shell=True)   	# Stop playing actual .Atura la reproducció anterior`
+>     `subprocess.call("mpc play 1", shell=True)  	# Play URL in the position  1 in the list`
 
 
 4.- Buttons positioning in the window and function command that executes
