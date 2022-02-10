@@ -4,7 +4,7 @@ Imagine a vintage radio cabinet with a touch screen that allows us to listen to 
 Up to here nothing is new, but we can also add TV trough internet and why not a new challeng  adding an SDR receiver to be able to tune in to any broadcasting frequency, HAM, air bands, etc.
 
 ![](https://github.com/ea3dyy/RadiumTV/blob/main/caratula2.jpg)
-![](https://github.com/ea3dyy/RadiumTV/blob/main/caratula.jpg)
+
 [Wach video clic here](https://youtu.be/B39s45QAH24)
 
 So here we are:
