@@ -28,5 +28,9 @@ Once installed we will configure the server from its conf file.
 
 `sudo nano /etc/mpd.conf`
 
+![](https://github.com/ea3dyy/RadiumTV/blob/main/conf1.JPG)
+
+
+
 
 
