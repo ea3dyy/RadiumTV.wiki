@@ -24,5 +24,8 @@ So let’s open a terminsl window continue with the following commands:
 
 `sudo apt-get install –y mpd mpc alsa utils`
 
+Once installed we will configure the server from its conf file.
+`sudo nano /etc/mpd.conf`
+
 
 
