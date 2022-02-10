@@ -16,7 +16,7 @@ Our project will be based on a 4GB Raspberry py B and a program developed in pyt
 Of course, the end of is part of everyone's imagination and creativity, but in this article we will only refer to the part, leaving the final finish for a close one.
 
 ### MPD i MPC
-The Raspberry Pi will initially behave like a player of local mp3 audio files or from the internet using the MPD daemon.
+The Raspberry Pi will initially behaves like a player of local mp3 audio files or from the internet using the MPD daemon.
 **MPD (music player daemon)** acts as an audio or streaming source server that will send the transmissions to the sound amplifier. On the other hand, **MPC (music player command)** will be the interface from which we will send the commands that manage play, stop, playlists, etc. Acting on your own local mp3 files or on your own internet URLs.
 
 ![](https://github.com/ea3dyy/RadiumTV/blob/main/mpcmpd.jpg)
