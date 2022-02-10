@@ -118,6 +118,8 @@ Each TKinter button opens the Chromium browser at the URL set to the correspondi
 >            `tv1='https://www.rtve.es/play/videos/directo/la-1/'
 >            `webbrowser.open(tv1,0,False)`
 
+6.- Run the OppenWebSDR program located on another Raspberry and play the user interface in a Chromium window
+
 
 
 
