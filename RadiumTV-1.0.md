@@ -40,7 +40,7 @@ We pay special attention to the configuration of the output device through the A
 
 ![](https://github.com/ea3dyy/RadiumTV/blob/main/soundcard.jpg)
 
-
+![](https://github.com/ea3dyy/RadiumTV/blob/main/alsa.JPG)
 
 
 
