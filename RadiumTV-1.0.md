@@ -65,6 +65,25 @@ _mpc load News -> Upload a new list_
 ## Software description
 The software is quite simple. It features a first screen with a group of buttons that play the 10 favorite stations. Below are the international stations grouped by countries that we will select from the buttons on the right.
 
+Let’s show the most basic sections of the program:
+
+1.- Let's start by importing the necessary libràries
+
+`# -*- coding:utf-8 -*-`
+`import Tkinter			# Per crear la finestra gràfica`
+`from Tkinter import Canvas`
+`from Tkinter import *`
+`from io import open		# obre un fitxer de text on es troba la llista de reproducció`
+`import sys`
+`import subprocess	# permet executar programes o instruccions externes a python`
+`import unicodedata		# codi de caràcters emprats en les etiquetes i comentaris`
+`import time			# importa data i hora per al rellotge`
+`import datetime			`
+`from datetime import date`
+`import webbrowser		# obre navegador per mostrar una URL`
+
+
+
 
 
 
